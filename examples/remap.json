@@ -1,0 +1,901 @@
+{
+  "format": "asa-remap-v1",
+  "mount": "/TG_Stack_10000_90/",
+  "entries": [
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Ammo/PrimalItem_GlowStick_Child.PrimalItem_GlowStick_Child_C",
+      "new": "/Game/Aberration/WeaponGlowStickThrow/PrimalItem_GlowStick.PrimalItem_GlowStick_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Consumables/PrimalItemConsumable_Mushroom_Aquatic_Child.PrimalItemConsumable_Mushroom_Aquatic_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Mushroom_Aquatic.PrimalItemConsumable_Mushroom_Aquatic_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Consumables/PrimalItemConsumable_Mushroom_Ascerbic_Child.PrimalItemConsumable_Mushroom_Ascerbic_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Mushroom_Ascerbic.PrimalItemConsumable_Mushroom_Ascerbic_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Consumables/PrimalItemConsumable_Mushroom_Auric_Child.PrimalItemConsumable_Mushroom_Auric_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Mushroom_Auric.PrimalItemConsumable_Mushroom_Auric_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Consumables/PrimalItemConsumable_NamelessVenom_Child.PrimalItemConsumable_NamelessVenom_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemConsumable_NamelessVenom.PrimalItemConsumable_NamelessVenom_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_CommonMushroom_Child.PrimalItemResource_CommonMushroom_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Items/Consumables/PrimalItemResource_CommonMushroom.PrimalItemResource_CommonMushroom_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_ElementOre_Child.PrimalItemResource_ElementOre_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_ElementOre.PrimalItemResource_ElementOre_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_FungalWood_Child.PrimalItemResource_FungalWood_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_FungalWood.PrimalItemResource_FungalWood_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_Gas_Child.PrimalItemResource_Gas_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_Gas.PrimalItemResource_Gas_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_Gem_BioLum_Child.PrimalItemResource_Gem_BioLum_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_Gem_BioLum.PrimalItemResource_Gem_BioLum_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_Gem_Element_Child.PrimalItemResource_Gem_Element_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_Gem_Element.PrimalItemResource_Gem_Element_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_Gem_Fertile_Child.PrimalItemResource_Gem_Fertile_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_Gem_Fertile.PrimalItemResource_Gem_Fertile_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Resources/PrimalItemResource_XenomorphPheromoneGland_Child.PrimalItemResource_XenomorphPheromoneGland_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Resources/PrimalItemResource_XenomorphPheromoneGland.PrimalItemResource_XenomorphPheromoneGland_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Aberration/Weapons/PrimalItem_WeaponClimbPick_Child.PrimalItem_WeaponClimbPick_Child_C",
+      "new": "/Game/Aberration/CoreBlueprints/Weapons/PrimalItem_WeaponClimbPick.PrimalItem_WeaponClimbPick_C",
+      "spoilable": null
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_AdvancedBullet_Child.PrimalItemAmmo_AdvancedBullet_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_AdvancedBullet.PrimalItemAmmo_AdvancedBullet_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_AdvancedRifleBullet_Child.PrimalItemAmmo_AdvancedRifleBullet_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_AdvancedRifleBullet.PrimalItemAmmo_AdvancedRifleBullet_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_AdvancedSniperBullet_Child.PrimalItemAmmo_AdvancedSniperBullet_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_AdvancedSniperBullet.PrimalItemAmmo_AdvancedSniperBullet_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_AggroTranqDart_Child.PrimalItemAmmo_AggroTranqDart_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_AggroTranqDart.PrimalItemAmmo_AggroTranqDart_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_ArrowStone_Child.PrimalItemAmmo_ArrowStone_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_ArrowStone.PrimalItemAmmo_ArrowStone_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_ArrowTranq_Child.PrimalItemAmmo_ArrowTranq_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_ArrowTranq.PrimalItemAmmo_ArrowTranq_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_BallistaArrow_Child.PrimalItemAmmo_BallistaArrow_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_BallistaArrow.PrimalItemAmmo_BallistaArrow_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_CannonBall_Child.PrimalItemAmmo_CannonBall_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_CannonBall.PrimalItemAmmo_CannonBall_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_CompoundBowArrow_Child.PrimalItemAmmo_CompoundBowArrow_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_CompoundBowArrow.PrimalItemAmmo_CompoundBowArrow_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_GrapplingHook_Child.PrimalItemAmmo_GrapplingHook_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_GrapplingHook.PrimalItemAmmo_GrapplingHook_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_RefinedTranqDart_Child.PrimalItemAmmo_RefinedTranqDart_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_RefinedTranqDart.PrimalItemAmmo_RefinedTranqDart_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_Rocket_Child.PrimalItemAmmo_Rocket_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_Rocket.PrimalItemAmmo_Rocket_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_SimpleBullet_Child.PrimalItemAmmo_SimpleBullet_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_SimpleBullet.PrimalItemAmmo_SimpleBullet_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_SimpleRifleBullet_Child.PrimalItemAmmo_SimpleRifleBullet_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_SimpleRifleBullet.PrimalItemAmmo_SimpleRifleBullet_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_SimpleShotgunBullet_Child.PrimalItemAmmo_SimpleShotgunBullet_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_SimpleShotgunBullet.PrimalItemAmmo_SimpleShotgunBullet_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_TranqDart_Child.PrimalItemAmmo_TranqDart_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_TranqDart.PrimalItemAmmo_TranqDart_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemAmmo_TranqSpearBolt_Child.PrimalItemAmmo_TranqSpearBolt_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_TranqSpearBolt.PrimalItemAmmo_TranqSpearBolt_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItemC4Ammo_Child.PrimalItemC4Ammo_Child_C",
+      "new": "/Game/PrimalEarth/Test/PrimalItemC4Ammo.PrimalItemC4Ammo_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItem_GasGrenade_Child.PrimalItem_GasGrenade_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_GasGrenade.PrimalItem_GasGrenade_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItem_PoisonGrenade_Child.PrimalItem_PoisonGrenade_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_PoisonGrenade.PrimalItem_PoisonGrenade_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItem_WeaponBola_Child.PrimalItem_WeaponBola_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponBola.PrimalItem_WeaponBola_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Ammo/PrimalItem_WeaponGrenade_Child.PrimalItem_WeaponGrenade_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItem_WeaponGrenade.PrimalItem_WeaponGrenade_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Amarberry_Child.PrimalItemConsumable_Berry_Amarberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Amarberry.PrimalItemConsumable_Berry_Amarberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Azulberry_Child.PrimalItemConsumable_Berry_Azulberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Azulberry.PrimalItemConsumable_Berry_Azulberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Cianberry_Child.PrimalItemConsumable_Berry_Cianberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Cianberry.PrimalItemConsumable_Berry_Cianberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Magenberry_Child.PrimalItemConsumable_Berry_Magenberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Magenberry.PrimalItemConsumable_Berry_Magenberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Mejoberry_Child.PrimalItemConsumable_Berry_Mejoberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Mejoberry.PrimalItemConsumable_Berry_Mejoberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Narcoberry_Child.PrimalItemConsumable_Berry_Narcoberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Narcoberry.PrimalItemConsumable_Berry_Narcoberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Stimberry_Child.PrimalItemConsumable_Berry_Stimberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Stimberry.PrimalItemConsumable_Berry_Stimberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Tintoberry_Child.PrimalItemConsumable_Berry_Tintoberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Tintoberry.PrimalItemConsumable_Berry_Tintoberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Berry_Verdberry_Child.PrimalItemConsumable_Berry_Verdberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Berry_Verdberry.PrimalItemConsumable_Berry_Verdberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_BloodPack_Child.PrimalItemConsumable_BloodPack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_BloodPack.PrimalItemConsumable_BloodPack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_BugRepellant_Child.PrimalItemConsumable_BugRepellant_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_BugRepellant.PrimalItemConsumable_BugRepellant_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedLambChop_Child.PrimalItemConsumable_CookedLambChop_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedLambChop.PrimalItemConsumable_CookedLambChop_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedMeat_Child.PrimalItemConsumable_CookedMeat_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedMeat.PrimalItemConsumable_CookedMeat_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedMeat_Fish_Child.PrimalItemConsumable_CookedMeat_Fish_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedMeat_Fish.PrimalItemConsumable_CookedMeat_Fish_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedMeat_Jerky_Child.PrimalItemConsumable_CookedMeat_Jerky_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedMeat_Jerky.PrimalItemConsumable_CookedMeat_Jerky_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedPrimeMeat_Child.PrimalItemConsumable_CookedPrimeMeat_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedPrimeMeat.PrimalItemConsumable_CookedPrimeMeat_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedPrimeMeat_Fish_Child.PrimalItemConsumable_CookedPrimeMeat_Fish_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedPrimeMeat_Fish.PrimalItemConsumable_CookedPrimeMeat_Fish_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_CookedPrimeMeat_Jerky_Child.PrimalItemConsumable_CookedPrimeMeat_Jerky_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_CookedPrimeMeat_Jerky.PrimalItemConsumable_CookedPrimeMeat_Jerky_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Honey_Child.PrimalItemConsumable_Honey_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Honey.PrimalItemConsumable_Honey_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_JellyVenom_Child.PrimalItemConsumable_JellyVenom_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_JellyVenom.PrimalItemConsumable_JellyVenom_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Kibble_Base_Large_Child.PrimalItemConsumable_Kibble_Base_Large_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Kibble_Base_Large.PrimalItemConsumable_Kibble_Base_Large_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Kibble_Base_Medium_Child.PrimalItemConsumable_Kibble_Base_Medium_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Kibble_Base_Medium.PrimalItemConsumable_Kibble_Base_Medium_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Kibble_Base_Small_Child.PrimalItemConsumable_Kibble_Base_Small_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Kibble_Base_Small.PrimalItemConsumable_Kibble_Base_Small_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Kibble_Base_Special_Child.PrimalItemConsumable_Kibble_Base_Special_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Kibble_Base_Special.PrimalItemConsumable_Kibble_Base_Special_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Kibble_Base_XLarge_Child.PrimalItemConsumable_Kibble_Base_XLarge_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Kibble_Base_XLarge.PrimalItemConsumable_Kibble_Base_XLarge_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Kibble_Base_XSmall_Child.PrimalItemConsumable_Kibble_Base_XSmall_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Kibble_Base_XSmall.PrimalItemConsumable_Kibble_Base_XSmall_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Narcotic_Child.PrimalItemConsumable_Narcotic_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Narcotic.PrimalItemConsumable_Narcotic_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_RawMeat_Child.PrimalItemConsumable_RawMeat_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawMeat.PrimalItemConsumable_RawMeat_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_RawMeat_Fish_Child.PrimalItemConsumable_RawMeat_Fish_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawMeat_Fish.PrimalItemConsumable_RawMeat_Fish_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_RawMutton_Child.PrimalItemConsumable_RawMutton_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawMutton.PrimalItemConsumable_RawMutton_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_RawPrimeMeat_Child.PrimalItemConsumable_RawPrimeMeat_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawPrimeMeat.PrimalItemConsumable_RawPrimeMeat_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_RawPrimeMeat_Fish_Child.PrimalItemConsumable_RawPrimeMeat_Fish_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawPrimeMeat_Fish.PrimalItemConsumable_RawPrimeMeat_Fish_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Amarberry_Child.PrimalItemConsumable_Seed_Amarberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Amarberry.PrimalItemConsumable_Seed_Amarberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Amarberry_SpeedHack_Child.PrimalItemConsumable_Seed_Amarberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Amarberry_SpeedHack.PrimalItemConsumable_Seed_Amarberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Azulberry_Child.PrimalItemConsumable_Seed_Azulberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Azulberry.PrimalItemConsumable_Seed_Azulberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Azulberry_SpeedHack_Child.PrimalItemConsumable_Seed_Azulberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Azulberry_SpeedHack.PrimalItemConsumable_Seed_Azulberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Cianberry_Child.PrimalItemConsumable_Seed_Cianberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Cianberry.PrimalItemConsumable_Seed_Cianberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Cianberry_SpeedHack_Child.PrimalItemConsumable_Seed_Cianberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Cianberry_SpeedHack.PrimalItemConsumable_Seed_Cianberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Citronal_Child.PrimalItemConsumable_Seed_Citronal_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Citronal.PrimalItemConsumable_Seed_Citronal_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Citronal_SpeedHack_Child.PrimalItemConsumable_Seed_Citronal_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Citronal_SpeedHack.PrimalItemConsumable_Seed_Citronal_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_DefensePlant_Child.PrimalItemConsumable_Seed_DefensePlant_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_DefensePlant.PrimalItemConsumable_Seed_DefensePlant_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_DefensePlant_SpeedHack_Child.PrimalItemConsumable_Seed_DefensePlant_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_DefensePlant_SpeedHack.PrimalItemConsumable_Seed_DefensePlant_SpeedHack_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Longrass_Child.PrimalItemConsumable_Seed_Longrass_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Longrass.PrimalItemConsumable_Seed_Longrass_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Longrass_SpeedHack_Child.PrimalItemConsumable_Seed_Longrass_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Longrass_SpeedHack.PrimalItemConsumable_Seed_Longrass_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Magenberry_Child.PrimalItemConsumable_Seed_Magenberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Magenberry.PrimalItemConsumable_Seed_Magenberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Magenberry_SpeedHack_Child.PrimalItemConsumable_Seed_Magenberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Magenberry_SpeedHack.PrimalItemConsumable_Seed_Magenberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Mejoberry_Child.PrimalItemConsumable_Seed_Mejoberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Mejoberry.PrimalItemConsumable_Seed_Mejoberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Mejoberry_SpeedHack_Child.PrimalItemConsumable_Seed_Mejoberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Mejoberry_SpeedHack.PrimalItemConsumable_Seed_Mejoberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Narcoberry_Child.PrimalItemConsumable_Seed_Narcoberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Narcoberry.PrimalItemConsumable_Seed_Narcoberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Narcoberry_SpeedHack_Child.PrimalItemConsumable_Seed_Narcoberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Narcoberry_SpeedHack.PrimalItemConsumable_Seed_Narcoberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Rockarrot_Child.PrimalItemConsumable_Seed_Rockarrot_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Rockarrot.PrimalItemConsumable_Seed_Rockarrot_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Rockarrot_SpeedHack_Child.PrimalItemConsumable_Seed_Rockarrot_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Rockarrot_SpeedHack.PrimalItemConsumable_Seed_Rockarrot_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Savoroot_Child.PrimalItemConsumable_Seed_Savoroot_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Savoroot.PrimalItemConsumable_Seed_Savoroot_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Savoroot_SpeedHack_Child.PrimalItemConsumable_Seed_Savoroot_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Savoroot_SpeedHack.PrimalItemConsumable_Seed_Savoroot_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Stimberry_Child.PrimalItemConsumable_Seed_Stimberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Stimberry.PrimalItemConsumable_Seed_Stimberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Stimberry_SpeedHack_Child.PrimalItemConsumable_Seed_Stimberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Stimberry_SpeedHack.PrimalItemConsumable_Seed_Stimberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Tintoberry_Child.PrimalItemConsumable_Seed_Tintoberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Tintoberry.PrimalItemConsumable_Seed_Tintoberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Tintoberry_SpeedHack_Child.PrimalItemConsumable_Seed_Tintoberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Tintoberry_SpeedHack.PrimalItemConsumable_Seed_Tintoberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Verdberry_Child.PrimalItemConsumable_Seed_Verdberry_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Verdberry.PrimalItemConsumable_Seed_Verdberry_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Seed_Verdberry_SpeedHack_Child.PrimalItemConsumable_Seed_Verdberry_SpeedHack_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/Seeds/PrimalItemConsumable_Seed_Verdberry_SpeedHack.PrimalItemConsumable_Seed_Verdberry_SpeedHack_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_SpoiledMeat_Child.PrimalItemConsumable_SpoiledMeat_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_SpoiledMeat.PrimalItemConsumable_SpoiledMeat_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Stimulant_Child.PrimalItemConsumable_Stimulant_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Stimulant.PrimalItemConsumable_Stimulant_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_SweetVeggieCake_Child.PrimalItemConsumable_SweetVeggieCake_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_SweetVeggieCake.PrimalItemConsumable_SweetVeggieCake_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Veggie_Citronal_Child.PrimalItemConsumable_Veggie_Citronal_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Veggie_Citronal.PrimalItemConsumable_Veggie_Citronal_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Veggie_Longrass_Child.PrimalItemConsumable_Veggie_Longrass_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Veggie_Longrass.PrimalItemConsumable_Veggie_Longrass_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Veggie_Rockarrot_Child.PrimalItemConsumable_Veggie_Rockarrot_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Veggie_Rockarrot.PrimalItemConsumable_Veggie_Rockarrot_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Consumables/PrimalItemConsumable_Veggie_Savoroot_Child.PrimalItemConsumable_Veggie_Savoroot_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_Veggie_Savoroot.PrimalItemConsumable_Veggie_Savoroot_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_BlueSap_Child.PrimalItemResource_BlueSap_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_BlueSap.PrimalItemResource_BlueSap_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_CondensedGas_Child.PrimalItemResource_CondensedGas_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_CondensedGas.PrimalItemResource_CondensedGas_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_CorruptedPolymer_Child.PrimalItemResource_CorruptedPolymer_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_CorruptedPolymer.PrimalItemResource_CorruptedPolymer_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_CorruptedWood_Child.PrimalItemResource_CorruptedWood_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_CorruptedWood.PrimalItemResource_CorruptedWood_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_ElementDustFromElement_Child.PrimalItemResource_ElementDustFromElement_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ElementDustFromElement.PrimalItemResource_ElementDustFromElement_C",
+      "spoilable": null
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_ElementDustFromShards_Child.PrimalItemResource_ElementDustFromShards_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ElementDustFromShards.PrimalItemResource_ElementDustFromShards_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_ElementDust_Child.PrimalItemResource_ElementDust_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ElementDust.PrimalItemResource_ElementDust_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_FracturedGem_Child.PrimalItemResource_FracturedGem_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_FracturedGem.PrimalItemResource_FracturedGem_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_RedSap_Child.PrimalItemResource_RedSap_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_RedSap.PrimalItemResource_RedSap_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_ScrapMetalIngot_Child.PrimalItemResource_ScrapMetalIngot_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ScrapMetalIngot.PrimalItemResource_ScrapMetalIngot_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_ScrapMetal_Child.PrimalItemResource_ScrapMetal_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_ScrapMetal.PrimalItemResource_ScrapMetal_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Extinction/Resources/PrimalItemResource_Silicate_Child.PrimalItemResource_Silicate_Child_C",
+      "new": "/Game/Extinction/CoreBlueprints/Resources/PrimalItemResource_Silicate.PrimalItemResource_Silicate_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Fjordur/Dinos/Desmodus/PrimalItem_SanguineElixir_Child.PrimalItem_SanguineElixir_Child_C",
+      "new": "/Game/Fjordur/Dinos/Desmodus/PrimalItem_SanguineElixir.PrimalItem_SanguineElixir_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Packs/Wasteland/Structures/TekChemBench/PrimalItemResource_Gasoline_Super_Child.PrimalItemResource_Gasoline_Super_Child_C",
+      "new": "/Game/Packs/Wasteland/Structures/TekChemBench/PrimalItemResource_Gasoline_Super.PrimalItemResource_Gasoline_Super_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_AmmoniteBlood_Child.PrimalItemResource_AmmoniteBlood_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_AmmoniteBlood.PrimalItemResource_AmmoniteBlood_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_AnglerGel_Child.PrimalItemResource_AnglerGel_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_AnglerGel.PrimalItemResource_AnglerGel_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_BlackPearl_Child.PrimalItemResource_BlackPearl_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_BlackPearl.PrimalItemResource_BlackPearl_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Charcoal_Child.PrimalItemResource_Charcoal_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Charcoal.PrimalItemResource_Charcoal_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_ChitinOrKeratin_Child.PrimalItemResource_ChitinOrKeratin_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ChitinOrKeratin.PrimalItemResource_ChitinOrKeratin_C",
+      "spoilable": null
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_ChitinPaste_Child.PrimalItemResource_ChitinPaste_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ChitinPaste.PrimalItemResource_ChitinPaste_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Chitin_Child.PrimalItemResource_Chitin_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Chitin.PrimalItemResource_Chitin_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Crystal_Child.PrimalItemResource_Crystal_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Crystal.PrimalItemResource_Crystal_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Electronics_Child.PrimalItemResource_Electronics_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Electronics.PrimalItemResource_Electronics_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_ElementPowerNode_Child.PrimalItemResource_ElementPowerNode_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementPowerNode.PrimalItemResource_ElementPowerNode_C",
+      "spoilable": null
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_ElementShard_Child.PrimalItemResource_ElementShard_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Element_Child.PrimalItemResource_Element_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Element.PrimalItemResource_Element_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Fibers_Child.PrimalItemResource_Fibers_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Fibers.PrimalItemResource_Fibers_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Flint_Child.PrimalItemResource_Flint_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Flint.PrimalItemResource_Flint_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Gasoline_Child.PrimalItemResource_Gasoline_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Gasoline.PrimalItemResource_Gasoline_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Gunpowder_Child.PrimalItemResource_Gunpowder_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Gunpowder.PrimalItemResource_Gunpowder_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Hair_Child.PrimalItemResource_Hair_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Hair.PrimalItemResource_Hair_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Hide_Child.PrimalItemResource_Hide_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Hide.PrimalItemResource_Hide_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Keratin_Child.PrimalItemResource_Keratin_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Keratin.PrimalItemResource_Keratin_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_LeechBlood_Child.PrimalItemResource_LeechBlood_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_LeechBlood.PrimalItemResource_LeechBlood_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_MetalIngot_Child.PrimalItemResource_MetalIngot_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_MetalIngot.PrimalItemResource_MetalIngot_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Metal_Child.PrimalItemResource_Metal_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Metal.PrimalItemResource_Metal_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Obsidian_Child.PrimalItemResource_Obsidian_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Obsidian.PrimalItemResource_Obsidian_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Oil_Child.PrimalItemResource_Oil_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Oil.PrimalItemResource_Oil_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Pelt_Child.PrimalItemResource_Pelt_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Pelt.PrimalItemResource_Pelt_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Polymer_Child.PrimalItemResource_Polymer_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Polymer.PrimalItemResource_Polymer_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Polymer_Organic_Child.PrimalItemResource_Polymer_Organic_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Polymer_Organic.PrimalItemResource_Polymer_Organic_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_RareFlower_Child.PrimalItemResource_RareFlower_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_RareFlower.PrimalItemResource_RareFlower_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_RareMushroom_Child.PrimalItemResource_RareMushroom_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_RareMushroom.PrimalItemResource_RareMushroom_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Sap_Child.PrimalItemResource_Sap_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Sap.PrimalItemResource_Sap_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Silicon_Child.PrimalItemResource_Silicon_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Silicon.PrimalItemResource_Silicon_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_SnailPaste_Child.PrimalItemResource_SnailPaste_Child_C",
+      "new": "/Game/PrimalEarth/Dinos/Achatina/PrimalItemResource_SnailPaste.PrimalItemResource_SnailPaste_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Sparkpowder_Child.PrimalItemResource_Sparkpowder_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Sparkpowder.PrimalItemResource_Sparkpowder_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_SquidOil_Child.PrimalItemResource_SquidOil_Child_C",
+      "new": "/Game/PrimalEarth/Dinos/Tusoteuthis/PrimalItemResource_SquidOil.PrimalItemResource_SquidOil_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Stone_Child.PrimalItemResource_Stone_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Stone.PrimalItemResource_Stone_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_SubstrateAbsorbent_Child.PrimalItemResource_SubstrateAbsorbent_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_SubstrateAbsorbent.PrimalItemResource_SubstrateAbsorbent_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Thatch_Child.PrimalItemResource_Thatch_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Thatch.PrimalItemResource_Thatch_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Wood_Child.PrimalItemResource_Wood_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Wood.PrimalItemResource_Wood_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/Resources/PrimalItemResource_Wool_Child.PrimalItemResource_Wool_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Wool.PrimalItemResource_Wool_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Ammo/PrimalItemAmmo_ArrowFlame_Child.PrimalItemAmmo_ArrowFlame_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Weapons/PrimalItemAmmo_ArrowFlame.PrimalItemAmmo_ArrowFlame_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Ammo/PrimalItemAmmo_Flamethrower_Child.PrimalItemAmmo_Flamethrower_Child_C",
+      "new": "/Game/ScorchedEarth/WeaponFlamethrower/PrimalItemAmmo_Flamethrower.PrimalItemAmmo_Flamethrower_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Ammo/PrimalItemAmmo_RocketHomingMissile_Child.PrimalItemAmmo_RocketHomingMissile_Child_C",
+      "new": "/Game/ScorchedEarth/WeaponHomingMissile/PrimalItemAmmo_RocketHomingMissile.PrimalItemAmmo_RocketHomingMissile_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Ammo/PrimalItem_WeaponClusterGrenade_Child.PrimalItem_WeaponClusterGrenade_Child_C",
+      "new": "/Game/ScorchedEarth/WeaponClusterGrenade/PrimalItem_WeaponClusterGrenade.PrimalItem_WeaponClusterGrenade_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Consumables/PrimalItemConsumable_CactusSap_Child.PrimalItemConsumable_CactusSap_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Consumables/PrimalItemConsumable_CactusSap.PrimalItemConsumable_CactusSap_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Consumables/PrimalItemConsumable_WyvernMilk_Child.PrimalItemConsumable_WyvernMilk_Child_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/BaseBPs/PrimalItemConsumable_WyvernMilk.PrimalItemConsumable_WyvernMilk_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_Clay_Child.PrimalItemResource_Clay_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Clay.PrimalItemResource_Clay_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_PreservingSalt_Child.PrimalItemResource_PreservingSalt_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_PreservingSalt.PrimalItemResource_PreservingSalt_C",
+      "spoilable": true
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_Propellant_Child.PrimalItemResource_Propellant_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Propellant.PrimalItemResource_Propellant_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_RawSalt_Child.PrimalItemResource_RawSalt_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_RawSalt.PrimalItemResource_RawSalt_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_Sand_Child.PrimalItemResource_Sand_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Sand.PrimalItemResource_Sand_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_Silk_Child.PrimalItemResource_Silk_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Silk.PrimalItemResource_Silk_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/ScorchedEarth/Resources/PrimalItemResource_Sulfur_Child.PrimalItemResource_Sulfur_Child_C",
+      "new": "/Game/ScorchedEarth/CoreBlueprints/Resources/PrimalItemResource_Sulfur.PrimalItemResource_Sulfur_C",
+      "spoilable": false
+    }
+  ],
+  "transport": [
+    {
+      "old": "/TG_Stack_10000_90/_Tools/TravelElement/PrimalItemResource_TG_Element_Travel.PrimalItemResource_TG_Element_Travel_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_Element.PrimalItemResource_Element_C",
+      "spoilable": false
+    },
+    {
+      "old": "/TG_Stack_10000_90/_Tools/TravelElementShard/PrimalItemResource_TG_ElementShard_Travel.PrimalItemResource_TG_ElementShard_Travel_C",
+      "new": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard_C",
+      "spoilable": false
+    }
+  ],
+  "sources": {
+    "cooker": [
+      "/AutomatedArkAscended/Cauldron/IndustrialCauldronAA2.IndustrialCauldronAA2_C"
+    ],
+    "cooler": [
+      "/AutomatedArkAscended/Refrigerator/AAIceBox.AAIceBox_C"
+    ],
+    "crop": [
+      "/ArkitectStructures/Structures/Misc/CropPlots/Wood/BP_ASR_CropPlotLarge_Wood.BP_ASR_CropPlotLarge_Wood_C",
+      "/ArkitectStructures/Structures/Misc/CropPlots/Wood/BP_ASR_CropPlotSmall_Wood.BP_ASR_CropPlotSmall_Wood_C",
+      "/Game/PrimalEarth/Structures/Wooden/CropPlotMedium_SM.CropPlotMedium_SM_C"
+    ],
+    "fuel": [
+      "/Game/PrimalEarth/Structures/StandingTorch.StandingTorch_C",
+      "/Game/PrimalEarth/Structures/WallTorch.WallTorch_C"
+    ],
+    "recipe": [
+      "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemCustomDrinkRecipe_Type1.PrimalItemCustomDrinkRecipe_Type1_C",
+      "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemCustomDrinkRecipe_Type2.PrimalItemCustomDrinkRecipe_Type2_C",
+      "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemCustomFoodRecipe_Type1.PrimalItemCustomFoodRecipe_Type1_C",
+      "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemCustomFoodRecipe_Type3.PrimalItemCustomFoodRecipe_Type3_C"
+    ],
+    "sorting": [
+      "/AutomatedArkAscended/SpoilingBin/PimalInventoryBP_AASpoilingBin.PimalInventoryBP_AASpoilingBin_C",
+      "/Game/PrimalEarth/CoreBlueprints/Inventories/PrimalInventoryBP_TekGenerator.PrimalInventoryBP_TekGenerator_C"
+    ],
+    "storage": [
+      "/BetterDedicatedStorage/BPs/WallStructure/BP_DedicatedStorageWall_Better.BP_DedicatedStorageWall_Better_C",
+      "/Game/PrimalEarth/StructuresPlus/Misc/DedicatedStorage/BP_DedicatedStorage.BP_DedicatedStorage_C"
+    ],
+    "supply_filter": [
+      "/AutomatedArkAscended/AAGrill/AAGrill.AAGrill_C",
+      "/AutomatedArkAscended/Structures/AAGrinder/IndustrialGrinderAA.IndustrialGrinderAA_C",
+      "/AutomatedArkAscended/Structures/OCDStorage/MetalSafe/OCDmetal.OCDmetal_C",
+      "/AutomatedArkAscended/Structures/OCDStorage/WoodSafe/OCDwood.OCDwood_C",
+      "/AutomatedArkAscended/Structures/TrashCan/AATrashCan.AATrashCan_C"
+    ]
+  }
+}
